@@ -1,0 +1,15 @@
+{
+  "name": "碧蓝档案 · 学生档案",
+  "short_name": "碧蓝档案学生档案",
+  "description": "本地离线版的碧蓝档案学生档案",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "favicon.ico", "sizes": "16x16 24x24 32x32 48x48 64x64 128x128 256x256", "type": "image/x-icon" }
+  ]
+}

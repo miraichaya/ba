@@ -1,0 +1,12 @@
+# Python ??
+__pycache__/
+*.pyc
+
+# IDE ??
+.idea/
+
+# ???????
+_cprofile/
+*.log
+Thumbs.db
+desktop.ini
