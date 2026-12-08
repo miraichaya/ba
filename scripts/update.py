@@ -40,7 +40,8 @@ from pathlib import Path
 import fetch_detail as fd
 import fetch_images as fi
 
-BASE = Path(__file__).resolve().parent
+# 脚本在 scripts/ 下，工程根目录是它的上一级
+BASE = Path(__file__).resolve().parent.parent
 DETAIL = BASE / "data" / "detail"
 MANIFEST = BASE / "data" / "art_manifest.json"
 
@@ -147,7 +148,7 @@ def sync_images() -> tuple[int, int, int]:
 
 
 def rebuild_index() -> bool:
-    script = BASE / "build_index.py"
+    script = BASE / "scripts" / "build_index.py"
     if not script.exists():
         return False
     result = subprocess.run([sys.executable, str(script)],

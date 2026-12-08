@@ -42,7 +42,8 @@ from pathlib import Path
 
 from PIL import Image
 
-BASE = Path(__file__).resolve().parent
+# 脚本在 scripts/ 下，工程根目录是它的上一级
+BASE = Path(__file__).resolve().parent.parent
 DATA = BASE / "data"
 MANIFEST = DATA / "art_manifest.json"
 IMG_AVATAR = DATA / "img" / "avatar"

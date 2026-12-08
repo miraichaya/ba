@@ -38,8 +38,9 @@ from pathlib import Path
 
 # ---------------------------------------------------------------- 常量
 
-BASE = Path(__file__).resolve().parent
-OUT_CSV = BASE / "students.csv"
+# 脚本在 scripts/ 下，工程根目录是它的上一级
+BASE = Path(__file__).resolve().parent.parent
+OUT_CSV = BASE / "data" / "students.csv"
 
 GAME_ALIAS = "ba"
 GAME_ID = 829

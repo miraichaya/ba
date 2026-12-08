@@ -33,7 +33,8 @@ import time
 import urllib.request
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+# 脚本在 scripts/ 下，工程根目录是它的上一级
+BASE = Path(__file__).resolve().parent.parent
 DATA = BASE / "data"
 DETAIL = DATA / "detail"
 OUT = DATA / "index.json"
