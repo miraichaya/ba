@@ -192,6 +192,7 @@
   "194919": "https://cdnimg.gamekee.com/wiki2.0/images/w_404/h_456/829/43637/2025/8/25/734387.png",
   "196516": "https://cdnimg.gamekee.com/wiki2.0/images/w_404/h_456/829/43637/2025/9/23/770221.png",
   "196517": "https://cdnimg.gamekee.com/wiki2.0/images/w_404/h_456/829/43637/2025/9/23/596599.png",
+  "196518": "https://cdnimg.gamekee.com/wiki2.0/pro/829/images/w_404/h_456/1609130/2026/11/9/69735751mxfxh5hf.png",
   "200994": "https://cdnimg.gamekee.com/wiki2.0/images/w_404/h_456/829/399789/2025/11/24/3379.png",
   "200995": "https://cdnimg.gamekee.com/wiki2.0/images/w_404/h_456/829/399789/2025/11/24/988655.png",
   "203474": "https://cdnimg.gamekee.com/wiki2.0/images/w_404/h_456/829/191981/2026/0/20/110774.png",
@@ -2594,6 +2595,13 @@
    "index": 1,
    "art_name": "默认",
    "url": "https://cdnimg.gamekee.com/wiki2.0/images/w_691/h_1300/829/43637/2025/9/23/376332.png"
+  },
+  {
+   "id": 196518,
+   "name": "志美子(魔法)",
+   "index": 1,
+   "art_name": "默认",
+   "url": "https://cdnimg.gamekee.com/wiki2.0/pro/829/images/w_1294/h_2399/1609130/2026/11/9/67404751mxeyhgho.png"
   },
   {
    "id": 200994,

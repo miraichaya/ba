@@ -1,5 +1,22 @@
 [
  {
+  "id": 196518,
+  "name": "志美子(魔法)",
+  "alias": "邪恶女干部,艾拉,图书妹",
+  "rarity": 3,
+  "school": "三一综合学园",
+  "club": "",
+  "role": "输出",
+  "attack_type": "爆炸",
+  "defense_type": "轻装甲",
+  "weapon": "",
+  "release_date": "2026-12-09",
+  "full_name": "円堂 シミコ",
+  "art_count": 1,
+  "avatar": "img/avatar/196518.webp",
+  "bind_updated": 1796820229
+ },
+ {
   "id": 229076,
   "name": "学美",
   "alias": "议长,真奈美",
@@ -2700,7 +2717,7 @@
   "full_name": "宇沢 レイサ(マジカル)",
   "art_count": 1,
   "avatar": "img/avatar/196517.webp",
-  "bind_updated": 1793186789
+  "bind_updated": 1796749708
  },
  {
   "id": 110433,
@@ -2734,7 +2751,7 @@
   "full_name": "守月 スズミ(マジカル)",
   "art_count": 1,
   "avatar": "img/avatar/196516.webp",
-  "bind_updated": 1788329002
+  "bind_updated": 1796749643
  },
  {
   "id": 101015,
@@ -2751,7 +2768,7 @@
   "full_name": "古関 ウイ",
   "art_count": 1,
   "avatar": "img/avatar/101015.webp",
-  "bind_updated": 1790944032
+  "bind_updated": 1796820528
  },
  {
   "id": 123586,
@@ -2785,7 +2802,7 @@
   "full_name": "円堂 シミコ",
   "art_count": 1,
   "avatar": "img/avatar/110432.webp",
-  "bind_updated": 1794799458
+  "bind_updated": 1796812221
  },
  {
   "id": 107665,
@@ -2802,7 +2819,7 @@
   "full_name": "河駒風 ラブ",
   "art_count": 3,
   "avatar": "img/avatar/107665.webp",
-  "bind_updated": 1788258436
+  "bind_updated": 1796820560
  },
  {
   "id": 110742,
@@ -3567,7 +3584,7 @@
   "full_name": "大野 ツクヨ",
   "art_count": 2,
   "avatar": "img/avatar/104722.webp",
-  "bind_updated": 1790943971
+  "bind_updated": 1796820471
  },
  {
   "id": 200995,
@@ -4621,7 +4638,7 @@
   "full_name": "渡海ココロ",
   "art_count": 1,
   "avatar": "img/avatar/221511.webp",
-  "bind_updated": 1794300935
+  "bind_updated": 1796751512
  },
  {
   "id": 221510,
@@ -4638,7 +4655,7 @@
   "full_name": "淵上 コトネ",
   "art_count": 1,
   "avatar": "img/avatar/221510.webp",
-  "bind_updated": 1790176360
+  "bind_updated": 1796751716
  },
  {
   "id": 193379,
